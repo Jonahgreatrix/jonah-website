@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jonah's Worms</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg, #020617, #0f172a);
+      color: white;
+    }
+
+    header {
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(2,6,23,0.8);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(10px);
+    }
+
+    header h1 { color: #22c55e; font-size: 22px; }
+
+    .btn {
+      background: #22c55e;
+      color: black;
+      padding: 12px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px 80px;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #cbd5f5;
+      font-size: 18px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #1e293b;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      color: #22c55e;
+    }
+
+    .price {
+      font-size: 36px;
+      color: #38bdf8;
+      margin: 25px 0;
+      font-weight: 700;
+    }
+
+    .section {
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 16px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    .highlight {
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: black;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin-top: 15px;
+      font-size: 18px;
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    footer {
+      padding: 30px;
+      text-align: center;
+      color: #94a3b8;
+      background: #020617;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Jonah's Worms</h1>
+  <a class="btn" href="#contact">Order Now</a>
+</header>
+
+<section class="hero">
+  <div class="badge">Fresh • Local • High Quality</div>
+  <h2>Premium European Nightcrawlers</h2>
+  <p>Top-quality fishing worms perfect for freshwater species like bass, yellowbelly, carp, and tilapia — plus usable for some saltwater fishing. Strong, lively, and proven to catch fish.</p>
+  <div class="price">$15 for 20 worms</div>
+  <a class="btn" href="#contact">Get Yours Now</a>
+</section>
+
+<section class="section">
+  <h2>Why My Worms?</h2>
+  <div class="grid">
+    <div class="card">Large, active European nightcrawlers</div>
+    <div class="card">Perfect for freshwater fishing success</div>
+    <div class="card">Works for some saltwater species</div>
+    <div class="card">Locally bred in Mount Cotton</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Target Species</h2>
+  <div class="grid">
+    <div class="card">Bass</div>
+    <div class="card">Yellowbelly</div>
+    <div class="card">Carp</div>
+    <div class="card">Tilapia</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Why Customers Buy</h2>
+  <div class="grid">
+    <div class="card highlight">Affordable and reliable bait</div>
+    <div class="card highlight">Easy local pickup</div>
+    <div class="card highlight">Great for beginners and experienced anglers</div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Order Now</h2>
+  <p>Located in Mount Cotton, Queensland</p>
+  <div class="contact">
+    <a href="tel:0493587808">📞 Call or Text: 0493 587 808</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Jonah's Worms | Fresh Bait, Better Fishing</p>
+</footer>
+
+</body>
+</html>
